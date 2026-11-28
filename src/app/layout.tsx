@@ -30,9 +30,9 @@ export default function RootLayout({
     <html lang="en">
       <head>
         {/* Midtrans Snap.js Script - SANDBOX MODE */}
-        <script 
+        <script
           src="https://app.sandbox.midtrans.com/snap/snap.js"
-          data-client-key="SB-Mid-client-61XuGAwQ8Bj8LxSS"
+          data-client-key={process.env.MIDTRANS_CLIENT_KEY}
         />
       </head>
       <body
